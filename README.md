@@ -21,7 +21,7 @@ The models map images to either:
 ### Download model weights
 
 Download the model weights here:  
-👉 **[[link coming soon]]**
+👉 https://natural-scenes-dataset.s3.amazonaws.com/index.html#other/blt_mpnet_weights/
 
 ---
 
